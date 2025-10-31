@@ -1,0 +1,14 @@
+users finder on kali linux>
+repo https://github.com/mishakorzik/UserFinder
+
+how to download
+apt update
+apt upgrade
+apt install git
+apt install curl
+apt install jq
+git clone https://github.com/mishakorzik/UserFinder
+
+how to launch it
+cd UserFinder
+bash UserFinder.sh
